@@ -2,7 +2,7 @@
 
 A deep-learning model that classifies CCTV-footage images as accident vs. non-accident.
 
-**SRM University AP, BTech capstone, May 2024 · 4-member team**
+**SRM University AP, BTech capstone, May 2024**
 
 ## Approach
 - ImageNet-pretrained VGG16 with the base frozen, plus added convolutional and dense layers (transfer learning)
